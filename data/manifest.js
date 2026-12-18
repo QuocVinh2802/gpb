@@ -537,7 +537,7 @@ window.LESSON_MANIFEST = {
         "Các tế bào u hình thoi, tạo thành bó đan chéo nhau (hình xương cá).",
         "Các hình ảnh phân bào."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "27",
@@ -555,7 +555,7 @@ window.LESSON_MANIFEST = {
         "Các tế bào u hình tròn hoặc biệt hóa giống nguyên bào cơ vân, xếp thành ổ đặc, ngăn cách nhau bởi vách sợi mỏng.",
         "Hoại tử u."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "28",
@@ -576,7 +576,7 @@ window.LESSON_MANIFEST = {
         "Đại bào nhiều nhân (giống hủy cốt bào).",
         "Tỉ lệ phân bào cao, phân bào bất thường."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "29",
@@ -594,7 +594,7 @@ window.LESSON_MANIFEST = {
         "Các đám tế bào u cơ trơn ác tính, nhân dị dạng, có khuynh hướng tạo bó.",
         "Mô gan bình thường."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "30",
