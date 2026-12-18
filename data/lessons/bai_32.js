@@ -1,4 +1,4 @@
-// Bài 32: Hạch tăng sản hỗn hợp nang và cận vỏ — Dữ liệu khoanh mục tiêu & ghi chú vi thể
+// Bài 32: Hạch tăng sản hỗn hợp nang và cận vỏ — Ảnh sạch không dấu + Khoanh & ghi chú đầy đủ các pha từ video
 window.LESSON_DATA = {
   id: '32',
   title: 'Hạch tăng sản hỗn hợp nang và cận vỏ',
@@ -24,7 +24,7 @@ window.LESSON_DATA = {
           id: 'fig-1',
           title: 'Hình 1 · Lâm sàng hạch tăng sản phản ứng vùng sau tai',
           time: '01:14',
-          src: 'Hinh_anh_Giai_phau_benh/02_Anh_dau_hieu_lam_sang/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhDauHieu_01_VungHam_HachTangSanHonHop.jpg',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_01.jpg',
           imgY: 66,
           stageH: 465,
           headerNote: {
@@ -39,76 +39,60 @@ window.LESSON_DATA = {
               mt: 'clinical',
               color: '#881337',
               shapes: [{ type: 'ellipse', px: 356, py: 220, rx: 32, ry: 26 }],
-              note: {
-                x: 822,
-                y: 165,
-                w: 150,
-                html: '<strong>Hạch sau tai tăng sản:</strong> kích thước &lt; 1,5 cm, mềm dẹt hoặc hơi chắc, di động tốt'
-              },
+              note: { x: 822, y: 165, w: 150, html: '<strong>Hạch sau tai tăng sản:</strong> kích thước &lt; 1,5 cm, mềm dẹt hoặc hơi chắc, di động tốt' },
               leaders: [{ fromX: 822, fromY: 205, toPx: 388, toPy: 220, curve: -16 }]
             }
           ]
         },
         {
           id: 'fig-2',
-          title: 'Hình 2 · Toàn cảnh hạch tăng sản ở độ phóng đại nhỏ nhất',
-          time: '02:01 – 02:32',
-          src: 'Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_01.jpg',
+          title: 'Hình 2 · Toàn cảnh hạch tăng sản ở độ phóng đại nhỏ nhất (gộp đủ 3 pha)',
+          time: '02:01 – 02:59',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_02.jpg',
           imgY: 78,
           stageH: 538,
           headerNote: {
             x: 170,
             y: 10,
             w: 640,
-            text: 'Hạch hình bầu dục, vỏ bao rõ; vùng vỏ & cận vỏ nở rộng nhưng vẫn tôn trọng cấu trúc bình thường của hạch'
+            text: 'Hạch bầu dục, vỏ bao rõ; vùng vỏ chứa nang limphô nhiều lớp kích thước không đều, vùng cận vỏ sáng màu & xoang bạch huyết'
           },
           annotations: [
             {
               id: '32-2a',
-              mt: 'mt2',
-              color: '#7e22ce',
+              mt: 'mt1',
+              color: '#1d4ed8',
               shapes: [
-                { type: 'ellipse', px: 312, py: 86, rx: 30, ry: 24 },
-                { type: 'ellipse', px: 254, py: 164, rx: 28, ry: 26 }
+                { type: 'ellipse', px: 452, py: 56, rx: 72, ry: 14, rot: 12 },
+                { type: 'ellipse', px: 562, py: 166, rx: 22, ry: 32 }
               ],
-              note: {
-                x: 8,
-                y: 112,
-                w: 150,
-                badge: 'MT2',
-                html: '<strong>Các nang limphô tăng sản</strong> ở vùng vỏ: xếp nhiều lớp, kích thước không đều, trung tâm mầm sáng màu'
-              },
+              note: { x: 822, y: 106, w: 150, badge: 'MT1', html: '<strong>Vỏ bao hạch rõ</strong> bao quanh &amp; <strong>xoang bạch huyết</strong> màu hồng dưới vỏ bao (bên phải)' },
               leaders: [
-                { fromX: 158, fromY: 145, toPx: 282, toPy: 86, curve: -20 },
-                { fromX: 158, fromY: 165, toPx: 226, toPy: 164, curve: 14 }
+                { fromX: 822, fromY: 132, toPx: 520, toPy: 66, curve: -18 },
+                { fromX: 822, fromY: 156, toPx: 584, toPy: 166, curve: 14 }
               ]
             },
             {
               id: '32-2b',
-              mt: 'mt1',
-              color: '#1d4ed8',
-              shapes: [{ type: 'ellipse', px: 562, py: 166, rx: 22, ry: 32 }],
-              note: {
-                x: 822,
-                y: 140,
-                w: 150,
-                badge: 'MT1',
-                html: '<strong>Xoang bạch huyết</strong> màu hồng dưới vỏ bao (bên phải), phân biệt với mô limphô màu tím'
-              },
-              leaders: [{ fromX: 822, fromY: 180, toPx: 584, toPy: 166, curve: -16 }]
+              mt: 'mt2',
+              color: '#7e22ce',
+              shapes: [
+                { type: 'ellipse', px: 302, py: 134, rx: 24, ry: 22 },
+                { type: 'ellipse', px: 250, py: 185, rx: 26, ry: 24 },
+                { type: 'ellipse', px: 376, py: 117, rx: 20, ry: 18 }
+              ],
+              note: { x: 8, y: 120, w: 150, badge: 'MT2', html: '<strong>Nang limphô tăng sản:</strong> xếp nhiều lớp, kích thước không đều, <strong>trung tâm mầm giãn rộng</strong> sáng màu' },
+              leaders: [
+                { fromX: 158, fromY: 155, toPx: 278, toPy: 134, curve: -18 },
+                { fromX: 158, fromY: 175, toPx: 224, toPy: 185, curve: 14 }
+              ]
             },
             {
               id: '32-2c',
               mt: 'mt3',
               color: '#0f766e',
               shapes: [{ type: 'ellipse', px: 348, py: 210, rx: 38, ry: 32 }],
-              note: {
-                x: 245,
-                y: 452,
-                w: 440,
-                badge: 'MT3',
-                html: '<strong>Vùng cận vỏ tăng sản</strong> đẩy các nang limphô ra xa (hơi sáng màu hơn do nhiều nguyên bào T &amp; tĩnh mạch sau mao mạch)'
-              },
+              note: { x: 245, y: 452, w: 440, badge: 'MT3', html: '<strong>Vùng cận vỏ tăng sản</strong> đẩy các nang limphô ra xa (hơi sáng màu hơn do nhiều nguyên bào T &amp; tĩnh mạch sau mao mạch)' },
               leaders: [{ fromX: 430, fromY: 452, toPx: 348, toPy: 242, curve: -18 }]
             }
           ]
@@ -118,21 +102,21 @@ window.LESSON_DATA = {
 
     {
       pageNumber: 2,
-      heading: '1. Tăng sản nang limphô, Trung tâm mầm & Vùng cận vỏ',
-      subHeading: 'Mục tiêu 2 & Mục tiêu 3 · (02:33 – 04:18)',
+      heading: '1. Tăng sản nang ("Bầu trời đầy sao"), Vùng cận vỏ & Ranh giới nang',
+      subHeading: 'Mục tiêu 2 & Mục tiêu 3 · (03:00 – 04:18)',
       figures: [
         {
           id: 'fig-3',
-          title: 'Hình 3 · Vùng vỏ: Nang limphô tăng sản xếp nhiều lớp & Vùng cận vỏ giãn rộng',
-          time: '02:33 – 03:34',
-          src: 'Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_02.jpg',
+          title: 'Hình 3 · Vùng vỏ: Đại thực bào "bầu trời đầy sao" trong trung tâm mầm & Vùng cận vỏ',
+          time: '03:00 – 03:34',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_03.jpg',
           imgY: 78,
           stageH: 538,
           headerNote: {
             x: 170,
             y: 10,
             w: 640,
-            text: 'Nang limphô tăng sản gồm viền limphô bào nhỏ tím đậm bao quanh trung tâm mầm giãn rộng sáng màu (hình ảnh bầu trời đầy sao)'
+            text: 'Nang limphô tăng sản: trung tâm mầm có nhiều hốc sáng (đại thực bào ăn thể bắt màu); vùng cận vỏ giãn rộng sáng đốm'
           },
           annotations: [
             {
@@ -140,19 +124,14 @@ window.LESSON_DATA = {
               mt: 'mt2',
               color: '#7e22ce',
               shapes: [
-                { type: 'ellipse', px: 175, py: 194, rx: 36, ry: 32 },
-                { type: 'ellipse', px: 62, py: 268, rx: 42, ry: 38 }
+                { type: 'ellipse', px: 312, py: 66, rx: 34, ry: 28 },
+                { type: 'ellipse', px: 204, py: 145, rx: 24, ry: 22 },
+                { type: 'ellipse', px: 82, py: 282, rx: 40, ry: 34 }
               ],
-              note: {
-                x: 8,
-                y: 185,
-                w: 150,
-                badge: 'MT2',
-                html: '<strong>Trung tâm mầm giãn rộng:</strong> có nhiều hốc sáng như <em>ngôi sao trên bầu trời</em> (đại thực bào ăn thể bắt màu)'
-              },
+              note: { x: 8, y: 175, w: 150, badge: 'MT2', html: '<strong>Trung tâm mầm giãn rộng:</strong> nhiều hốc sáng như <em>ngôi sao trên bầu trời</em> (đại thực bào ăn thể bắt màu)' },
               leaders: [
-                { fromX: 158, fromY: 215, toPx: 139, toPy: 194, curve: -16 },
-                { fromX: 158, fromY: 240, toPx: 104, toPy: 268, curve: 18 }
+                { fromX: 158, fromY: 205, toPx: 180, toPy: 145, curve: -18 },
+                { fromX: 158, fromY: 230, toPx: 122, toPy: 282, curve: 18 }
               ]
             },
             {
@@ -160,13 +139,7 @@ window.LESSON_DATA = {
               mt: 'mt3',
               color: '#0f766e',
               shapes: [{ type: 'ellipse', px: 246, py: 268, rx: 56, ry: 74, rot: -38 }],
-              note: {
-                x: 245,
-                y: 452,
-                w: 440,
-                badge: 'MT3',
-                html: '<strong>Vùng cận vỏ tăng sản</strong> (vòng tròn đen): nền tím limphô bào nhỏ xen đốm sáng của <strong>nguyên bào T</strong> tăng sản'
-              },
+              note: { x: 245, y: 452, w: 440, badge: 'MT3', html: '<strong>Vùng cận vỏ tăng sản:</strong> nền tím limphô bào nhỏ xen đốm sáng của <strong>nguyên bào T</strong> tăng sản' },
               leaders: [{ fromX: 430, fromY: 452, toPx: 246, toPy: 342, curve: -18 }]
             }
           ]
@@ -175,7 +148,7 @@ window.LESSON_DATA = {
           id: 'fig-4',
           title: 'Hình 4 · Phóng đại lớn ranh giới Nang limphô tăng sản & Vùng cận vỏ',
           time: '03:35 – 04:18',
-          src: 'Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_03.jpg',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_04.jpg',
           imgY: 78,
           stageH: 538,
           headerNote: {
@@ -190,13 +163,7 @@ window.LESSON_DATA = {
               mt: 'mt3',
               color: '#0f766e',
               shapes: [{ type: 'ellipse', px: 82, py: 112, rx: 46, ry: 40 }],
-              note: {
-                x: 8,
-                y: 120,
-                w: 150,
-                badge: 'MT3',
-                html: '<strong>Vùng cận vỏ tăng sản</strong> nằm kế cận phía ngoài nang limphô (dấu * xanh nhạt)'
-              },
+              note: { x: 8, y: 120, w: 150, badge: 'MT3', html: '<strong>Vùng cận vỏ tăng sản</strong> nằm kế cận phía ngoài nang limphô' },
               leaders: [{ fromX: 158, fromY: 155, toPx: 36, toPy: 112, curve: -20 }]
             },
             {
@@ -204,13 +171,7 @@ window.LESSON_DATA = {
               mt: 'mt2',
               color: '#1d4ed8',
               shapes: [{ type: 'ellipse', px: 258, py: 158, rx: 24, ry: 48, rot: -20 }],
-              note: {
-                x: 225,
-                y: 452,
-                w: 440,
-                badge: 'MT2',
-                html: '<strong>Viền limphô bào nhỏ</strong> màu tím đậm bao quanh trung tâm mầm (3 mũi tên xanh nhạt ở giữa)'
-              },
+              note: { x: 225, y: 452, w: 440, badge: 'MT2', html: '<strong>Viền limphô bào nhỏ</strong> màu tím đậm bao quanh trung tâm mầm' },
               leaders: [{ fromX: 390, fromY: 452, toPx: 258, toPy: 206, curve: -18 }]
             },
             {
@@ -218,13 +179,7 @@ window.LESSON_DATA = {
               mt: 'mt2',
               color: '#7e22ce',
               shapes: [{ type: 'ellipse', px: 420, py: 175, rx: 44, ry: 48 }],
-              note: {
-                x: 822,
-                y: 155,
-                w: 150,
-                badge: 'MT2',
-                html: '<strong>Trung tâm mầm:</strong> đa dạng tế bào + nhiều <strong>đại thực bào ăn thể bắt màu</strong> (hốc sáng)'
-              },
+              note: { x: 822, y: 155, w: 150, badge: 'MT2', html: '<strong>Trung tâm mầm:</strong> đa dạng tế bào + nhiều <strong>đại thực bào ăn thể bắt màu</strong> (hốc sáng)' },
               leaders: [{ fromX: 822, fromY: 195, toPx: 464, toPy: 175, curve: -18 }]
             }
           ]
@@ -239,17 +194,17 @@ window.LESSON_DATA = {
       figures: [
         {
           id: 'fig-5',
-          title: 'Hình 5 · Trung tâm mầm: Nguyên tâm bào, Tâm bào & Viền limphô bào nhỏ',
-          time: '04:19 – 04:50',
+          title: 'Hình 5 · Trung tâm mầm (gộp đủ 2 pha): Đại thực bào, Nguyên tâm bào, Tâm bào & Viền nang',
+          time: '03:52 – 04:50',
           highYield: 'Trọng tâm thi',
-          src: 'Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_04.jpg',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_05.jpg',
           imgY: 82,
           stageH: 548,
           headerNote: {
             x: 170,
             y: 10,
             w: 640,
-            text: 'Phân biệt các loại tế bào trong nang limphô tăng sản ở độ phóng đại lớn nhất:'
+            text: 'Độ phóng đại lớn nhất: phân biệt đại thực bào ăn thể bắt màu (pha 1) & nguyên tâm bào, tâm bào, viền limphô bào nhỏ (pha 2):'
           },
           annotations: [
             {
@@ -257,14 +212,23 @@ window.LESSON_DATA = {
               mt: 'mt2',
               color: '#1d4ed8',
               shapes: [{ type: 'ellipse', px: 60, py: 178, rx: 22, ry: 34 }],
-              note: {
-                x: 8,
-                y: 155,
-                w: 150,
-                badge: 'MT2',
-                html: '<strong>Viền limphô bào nhỏ</strong> (6–12 µm): nhân tròn tím đậm (2 mũi tên đen bên trái)'
-              },
-              leaders: [{ fromX: 158, fromY: 190, toPx: 38, toPy: 178, curve: -16 }]
+              note: { x: 8, y: 210, w: 150, badge: 'MT2', html: '<strong>Viền limphô bào nhỏ</strong> (6–12 µm): nhân tròn tím đậm (ngoài trung tâm mầm)' },
+              leaders: [{ fromX: 158, fromY: 240, toPx: 38, toPy: 178, curve: -16 }]
+            },
+            {
+              id: '32-5d',
+              mt: 'mt2',
+              color: '#b45309',
+              shapes: [
+                { type: 'circle', px: 256, py: 118, r: 22 },
+                { type: 'circle', px: 205, py: 250, r: 20 },
+                { type: 'circle', px: 542, py: 38, r: 22 }
+              ],
+              note: { x: 8, y: 74, w: 150, badge: 'MT2', html: '<strong>Đại thực bào ăn thể bắt màu:</strong> tế bào lớn nhất, bào tương chứa mảnh vụn trong hốc sáng (hình ảnh bầu trời đầy sao)' },
+              leaders: [
+                { fromX: 158, fromY: 118, toPx: 234, toPy: 118, curve: -18 },
+                { fromX: 158, fromY: 138, toPx: 185, toPy: 250, curve: 18 }
+              ]
             },
             {
               id: '32-5b',
@@ -274,16 +238,10 @@ window.LESSON_DATA = {
                 { type: 'circle', px: 218, py: 162, r: 17 },
                 { type: 'circle', px: 245, py: 226, r: 17 }
               ],
-              note: {
-                x: 822,
-                y: 112,
-                w: 150,
-                badge: 'MT2',
-                html: '<strong>Nguyên tâm bào</strong> (~20 µm, lớn gấp 3× hồng cầu): nhân tròn, hạch nhân bám màng nhân (2 mũi tên xanh đậm)'
-              },
+              note: { x: 822, y: 120, w: 150, badge: 'MT2', html: '<strong>Nguyên tâm bào</strong> (~20 µm, lớn gấp 3× hồng cầu): nhân tròn, hạch nhân bám màng nhân' },
               leaders: [
-                { fromX: 822, fromY: 155, toPx: 235, toPy: 162, curve: -26 },
-                { fromX: 822, fromY: 175, toPx: 262, toPy: 226, curve: 22 }
+                { fromX: 822, fromY: 158, toPx: 235, toPy: 162, curve: -26 },
+                { fromX: 822, fromY: 178, toPx: 262, toPy: 226, curve: 22 }
               ]
             },
             {
@@ -294,13 +252,7 @@ window.LESSON_DATA = {
                 { type: 'circle', px: 342, py: 250, r: 16 },
                 { type: 'circle', px: 418, py: 260, r: 16 }
               ],
-              note: {
-                x: 245,
-                y: 458,
-                w: 440,
-                badge: 'MT2',
-                html: '<strong>Tâm bào</strong> (12–20 µm): nhân có <strong>khía lõm</strong>, hạch nhân không rõ (2 mũi tên xanh nhạt)'
-              },
+              note: { x: 245, y: 458, w: 440, badge: 'MT2', html: '<strong>Tâm bào</strong> (12–20 µm): nhân có <strong>khía lõm</strong>, hạch nhân không rõ' },
               leaders: [
                 { fromX: 400, fromY: 458, toPx: 342, toPy: 266, curve: -18 },
                 { fromX: 500, fromY: 458, toPx: 418, toPy: 276, curve: 18 }
@@ -313,7 +265,7 @@ window.LESSON_DATA = {
           title: 'Hình 6 · Vùng cận vỏ tăng sản: Nguyên bào T & Tĩnh mạch sau mao mạch',
           time: '04:51 – 05:38',
           highYield: 'Trọng tâm thi',
-          src: 'Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_05.jpg',
+          src: 'Hinh_anh_Web/Bai_32/Bai32_Clean_06.jpg',
           imgY: 82,
           stageH: 548,
           headerNote: {
@@ -332,13 +284,7 @@ window.LESSON_DATA = {
                 { type: 'circle', px: 126, py: 276, r: 16 },
                 { type: 'circle', px: 176, py: 322, r: 16 }
               ],
-              note: {
-                x: 8,
-                y: 160,
-                w: 150,
-                badge: 'MT3',
-                html: '<strong>Nguyên bào T tăng sản:</strong> kích thước lớn, nhân sáng, <strong>hạch nhân to rõ nằm giữa nhân</strong> (mũi tên xanh nhạt)'
-              },
+              note: { x: 8, y: 160, w: 150, badge: 'MT3', html: '<strong>Nguyên bào T tăng sản:</strong> kích thước lớn, nhân sáng, <strong>hạch nhân to rõ nằm giữa nhân</strong>' },
               leaders: [
                 { fromX: 158, fromY: 185, toPx: 126, toPy: 108, curve: -22 },
                 { fromX: 158, fromY: 225, toPx: 110, toPy: 276, curve: 18 },
@@ -354,13 +300,7 @@ window.LESSON_DATA = {
                 { type: 'ellipse', px: 246, py: 174, rx: 26, ry: 22 },
                 { type: 'ellipse', px: 410, py: 180, rx: 26, ry: 20 }
               ],
-              note: {
-                x: 822,
-                y: 145,
-                w: 150,
-                badge: 'MT3',
-                html: '<strong>Tĩnh mạch sau mao mạch tăng sản:</strong> tế bào nội mô cao, nhân to và sáng (mũi tên xanh đậm)'
-              },
+              note: { x: 822, y: 145, w: 150, badge: 'MT3', html: '<strong>Tĩnh mạch sau mao mạch tăng sản:</strong> tế bào nội mô cao, nhân to và sáng' },
               leaders: [
                 { fromX: 822, fromY: 175, toPx: 288, toPy: 74, curve: -32 },
                 { fromX: 822, fromY: 195, toPx: 436, toPy: 180, curve: 16 }
@@ -375,22 +315,10 @@ window.LESSON_DATA = {
   summary: {
     title: 'Tóm tắt chẩn đoán: Hạch tăng sản hỗn hợp nang và cận vỏ (04:51)',
     items: [
-      {
-        color: '#1d4ed8',
-        html: '<strong style="color:#1d4ed8">1. Cấu trúc hạch còn nguyên vẹn:</strong> không bị phá vỡ/xóa bỏ; các vùng tăng sản chỉ nở rộng và chèn ép vùng kế cận.'
-      },
-      {
-        color: '#7e22ce',
-        html: '<strong style="color:#7e22ce">2. Tăng sản nang (vùng vỏ):</strong> nang limphô nhiều lớp, kích thước không đều; trung tâm mầm giãn rộng, đa dạng tế bào (nguyên tâm bào, tâm bào, đại thực bào ăn thể bắt màu "bầu trời đầy sao").'
-      },
-      {
-        color: '#0f766e',
-        html: '<strong style="color:#0f766e">3. Tăng sản vùng cận vỏ:</strong> giãn rộng sáng màu hơn, chứa nhiều <strong>nguyên bào T</strong> (hạch nhân to giữa nhân) và <strong>tĩnh mạch sau mao mạch</strong> nội mô cao.'
-      },
-      {
-        color: '#475569',
-        html: '<strong style="color:#475569">4. Tính chất lành tính:</strong> phân biệt rõ với limphôm (xóa cấu trúc hạch, tăng sinh đơn dạng) — khi hết kích thích kháng nguyên, hạch có thể nhỏ lại bình thường.'
-      }
+      { color: '#1d4ed8', html: '<strong style="color:#1d4ed8">1. Cấu trúc hạch còn nguyên vẹn:</strong> không bị phá vỡ/xóa bỏ; các vùng tăng sản chỉ nở rộng và chèn ép vùng kế cận.' },
+      { color: '#7e22ce', html: '<strong style="color:#7e22ce">2. Tăng sản nang (vùng vỏ):</strong> nang limphô nhiều lớp, kích thước không đều; trung tâm mầm giãn rộng, đa dạng tế bào (nguyên tâm bào, tâm bào, đại thực bào ăn thể bắt màu "bầu trời đầy sao").' },
+      { color: '#0f766e', html: '<strong style="color:#0f766e">3. Tăng sản vùng cận vỏ:</strong> giãn rộng sáng màu hơn, chứa nhiều <strong>nguyên bào T</strong> (hạch nhân to giữa nhân) và <strong>tĩnh mạch sau mao mạch</strong> nội mô cao.' },
+      { color: '#475569', html: '<strong style="color:#475569">4. Tính chất lành tính:</strong> phân biệt rõ với limphôm (xóa cấu trúc hạch, tăng sinh đơn dạng) — khi hết kích thích kháng nguyên, hạch có thể nhỏ lại bình thường.' }
     ]
   }
 };

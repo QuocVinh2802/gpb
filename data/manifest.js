@@ -607,7 +607,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:22",
       "sourceType": "PDF",
       "visualCount": 10,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_30_Boc_chan_rang/Bai30_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_30/Bai30_Clean_06.jpg",
       "objectives": [
         "Biểu mô lát tầng lót vách bọc. Một số tế bào chuyển sản thành tế bào đài tiết nhầy và tế bào trụ có lông chuyển.",
         "Lòng bọc chứa dịch và tinh thể cholesterol.",
@@ -627,7 +627,7 @@ window.LESSON_MANIFEST = {
       "durationText": "04:54",
       "sourceType": "PDF",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_31_U_nguyen_bao_tao_men/Bai31_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_31/Bai31_Clean_05.jpg",
       "objectives": [
         "Đám tế bào u dạng nang, dạng đám rối, dạng gai.",
         "Hiện tượng phân cực ngược của nhân tế bào u ngoại vi.",
@@ -647,7 +647,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:44",
       "sourceType": "PDF",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_32_Hach_tang_san_hon_hop_nang_va_can_vo/Bai32_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_32/Bai32_Clean_04.jpg",
       "objectives": [
         "Cấu trúc hạch còn nguyên vẹn: vùng vỏ, vùng cận vỏ, vùng tủy và các xoang bạch huyết.",
         "Tăng sản nang: vùng vỏ có các nang limphô tăng sản, xếp thành nhiều lớp, kích thước không đều; trung tâm mầm giãn rộng với sự đa dạng tế bào.",
@@ -666,7 +666,7 @@ window.LESSON_MANIFEST = {
       "durationText": "02:56",
       "sourceType": "PDF",
       "visualCount": 4,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_33_Hach_tang_san_xoang/Bai33_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_33/Bai33_Clean_02.jpg",
       "objectives": [
         "Các xoang bạch huyết giãn rộng, chứa đầy mô bào tăng sản."
       ],
@@ -683,7 +683,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:26",
       "sourceType": "PDF",
       "visualCount": 5,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_34_Limphom_khong_Hodgkin_o_amidan/Bai34_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_34/Bai34_Clean_03.jpg",
       "objectives": [
         "Cấu trúc amiđan bị xóa.",
         "Thấm nhập lan tỏa các tế bào limphô kích thước lớn (giống với limphô bào B ngoài nang: tế bào lớn gấp 3–5 lần limphô bào nhỏ, nhân lớn hình tròn hay bầu dục, có 1–2 hạch nhân to).",
@@ -702,7 +702,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:43",
       "sourceType": "PDF",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_35_Limphom_Hodgkin_cua_hach/Bai35_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_35/Bai35_Clean_06.jpg",
       "objectives": [
         "Cấu trúc hạch bị xóa.",
         "Đa dạng tế bào: Tế bào Reed-Sternberg kinh điển: Dạng hai nhân (tế bào Reed-Sternberg kinh điển điển hình), Dạng nhiều nhân. Tế bào Reed-Sternberg biến thể dạng một nhân (tế bào Hodgkin). Limphô bào, tương bào, bạch cầu đa nhân ái toan.",
@@ -721,7 +721,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:29",
       "sourceType": "PDF",
       "visualCount": 10,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_36_Carcinom_te_bao_gai_di_can_hach/Bai36_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_36/Bai36_Clean_07.jpg",
       "objectives": [
         "Đám tế bào gai ung thư biệt hóa tốt, xâm nhập và phá hủy nhu mô hạch.",
         "Cầu sừng.",
@@ -740,7 +740,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:43",
       "sourceType": "PDF",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_37_Carcinom_te_bao_gai_phe_quan/Bai37_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_37/Bai37_Clean_05.jpg",
       "objectives": [
         "Đám tế bào gai ung thư biệt hóa vừa xâm nhập nhu mô phổi.",
         "Hiện tượng hoại tử trung tâm.",
@@ -759,7 +759,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:26",
       "sourceType": "PDF",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_38_Carcinom_tuyen_phe_quan/Bai38_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_38/Bai38_Clean_06.jpg",
       "objectives": [
         "Tế bào ung thư hình vuông hoặc hình trụ, nhân tăng sắc, dị dạng; một số tế bào có không bào tiết nhầy ở cực đỉnh.",
         "Tế bào ung thư lót vách phế nang, tạo nhú.",

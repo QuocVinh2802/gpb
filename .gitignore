@@ -9,6 +9,8 @@ sample.png
 .freebuff/
 Bai_giang_HTML/
 _site/
+_ref_annotated/
+scripts/__pycache__/
 
 # OS / editor noise
 .DS_Store
