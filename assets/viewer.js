@@ -527,7 +527,7 @@
 
   if (meta.ready) {
     const script = document.createElement('script');
-    script.src = `data/lessons/bai_${meta.id}.js?v=3`;
+    script.src = `data/lessons/bai_${meta.id}.js?v=4`;
     script.onload = () => {
       if (window.LESSON_DATA) renderReadyLesson(window.LESSON_DATA);
       else renderPendingLesson();

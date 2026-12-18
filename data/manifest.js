@@ -341,7 +341,7 @@ window.LESSON_MANIFEST = {
         "Tỉ lệ phân bào tăng, phân bào bất thường.",
         "Hoại tử u."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "17",
@@ -361,7 +361,7 @@ window.LESSON_MANIFEST = {
         "Vách bọc thấm nhập limphô bào, tương bào, đại thực bào.",
         "Mô tuyến nước bọt phụ."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "18",
@@ -381,7 +381,7 @@ window.LESSON_MANIFEST = {
         "Mô đệm sợi, hyalin, dạng nhầy, dạng sụn, dạng xương.",
         "Vỏ bao sợi."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "19",
@@ -402,7 +402,7 @@ window.LESSON_MANIFEST = {
         "Vỏ bao sợi.",
         "Mô tuyến nước bọt bình thường ngoài vỏ bao u."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "20",
@@ -423,7 +423,7 @@ window.LESSON_MANIFEST = {
         "Mô đệm sợi thấm nhập lymphô bào, hình thành trung tâm mầm.",
         "Hiện tượng xâm nhập của u vào mô lành xung quanh."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "21",
@@ -442,7 +442,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng xâm nhập quanh dây thần kinh.",
         "Hiện tượng xâm nhập vào mô tuyến nước bọt bình thường xung quanh."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "22",
@@ -460,7 +460,7 @@ window.LESSON_MANIFEST = {
         "Bề mặt tổn thương: Hiện tượng tăng sản lớp biểu mô lát tầng không sừng hóa. Dịch xuất mủ - tơ huyết – xuất huyết ở bề mặt bị loét.",
         "Mô liên kết thưa bên dưới biểu mô: Thấm nhập tế bào viêm: limphô bào, tương bào, đại thực bào, một số bạch cầu đa nhân. Mạch máu tân sinh; tế bào nội mô phồng to."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "23",
@@ -479,7 +479,7 @@ window.LESSON_MANIFEST = {
         "Đám canxi hóa nghịch dưỡng.",
         "Mô sợi tăng sinh: nguyên bào sợi, sợi collagen."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "24",
@@ -499,7 +499,7 @@ window.LESSON_MANIFEST = {
         "Vỏ bao sợi mỏng.",
         "Biểu mô lát tầng kiểu cận sừng hóa của niêm mạc nướu răng."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "25",
@@ -519,7 +519,7 @@ window.LESSON_MANIFEST = {
         "Cục huyết khối tổ chức hóa.",
         "Bó cơ vân và tuyến nước bọt phụ tiết nhầy."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "26",
