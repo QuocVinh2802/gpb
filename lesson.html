@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài giảng Giải phẫu bệnh — Khoanh mục tiêu &amp; Ghi chú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Mali:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="toolbar">
+  <div class="toolbar-left">
+    <a class="nav-pill" href="index.html">← Mục lục</a>
+    <span class="brand-pill" id="brandPill">Đang tải bài học...</span>
+  </div>
+
+  <div class="toolbar-center" id="filterBar" role="group" aria-label="Lọc theo mục tiêu"></div>
+
+  <div class="toolbar-right">
+    <a class="nav-pill" id="btnPrev" href="#">‹ Bài trước</a>
+    <a class="nav-pill" id="btnNext" href="#">Bài sau ›</a>
+    <button class="action-btn" id="btnFont" title="Chuyển giữa chữ viết tay và chữ in">Chữ viết tay ✓</button>
+    <button class="action-btn" id="btnQuiz" title="Ẩn chữ ghi chú để tự nhớ vị trí khoanh">Tự kiểm tra</button>
+    <button class="action-btn done-btn" id="btnDone" title="Lưu tiến độ vào trình duyệt">Đánh dấu đã học</button>
+    <button class="action-btn" id="btnPrint" title="In hoặc xuất PDF">In / PDF</button>
+  </div>
+</header>
+
+<main class="notebook" id="notebook"></main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-inner">
+    <div class="lightbox-head">
+      <strong id="lightboxTitle" style="font-size:14px;color:#0f172a;">Phóng to hình minh họa</strong>
+      <button class="lightbox-close" id="lightboxClose">Đóng (Esc)</button>
+    </div>
+    <div id="lightboxBody"></div>
+  </div>
+</div>
+
+<script src="data/manifest.js"></script>
+<script src="assets/viewer.js"></script>
+</body>
+</html>

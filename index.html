@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giải phẫu bệnh thực tập — Khoanh mục tiêu &amp; Ghi chú (38 bài)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Mali:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<main class="home-shell">
+  <section class="hero-card">
+    <div>
+      <div class="hero-kicker">Bộ môn Giải phẫu bệnh — Trường Đại học Y khoa Phạm Ngọc Thạch</div>
+      <h1 class="hero-title">Thực tập Giải phẫu bệnh · Khoanh mục tiêu &amp; Ghi chú</h1>
+      <p class="hero-desc">
+        Tài liệu ôn tập vi thể &amp; đại thể theo phong cách ghi chú GoodNotes: khoanh chính xác từng cấu trúc mục tiêu,
+        chế độ tự kiểm tra, lọc theo mục tiêu và in PDF.
+      </p>
+    </div>
+    <div class="hero-stats" id="heroStats"></div>
+  </section>
+
+  <section class="controls-panel" aria-label="Tìm kiếm và lọc bài học">
+    <div class="controls-row">
+      <div class="search-wrap">
+        <input id="searchInput" class="search-input" type="search" placeholder="Tìm theo số bài, tên bài hoặc từ khóa mục tiêu (vd: 30, boc chan rang, cholesterol)..." autocomplete="off">
+      </div>
+      <div class="pill-row" id="statusChips">
+        <button class="chip-btn active" data-status="all">Tất cả</button>
+        <button class="chip-btn" data-status="ready">Đã khoanh chi tiết</button>
+        <button class="chip-btn" data-status="pending">Sắp cập nhật</button>
+        <button class="chip-btn" data-status="done">Đã học ✓</button>
+      </div>
+    </div>
+    <div class="pill-row" id="groupChips"></div>
+  </section>
+
+  <section class="lesson-grid" id="lessonGrid" aria-label="Danh sách 38 bài thực tập"></section>
+</main>
+
+<script src="data/manifest.js"></script>
+<script src="assets/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Heavy local source media & build/transcription folders (not needed for GitHub Pages)
+Video/
+_stt/
+_md_build/
+Chép lời/
+*.pdf
+*.mp4
+sample.png
+.freebuff/
+Bai_giang_HTML/
+_site/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
