@@ -46,7 +46,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:35",
       "sourceType": "Whisper",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_01_Not_tophi_benh_gut/Bai01_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_01/Bai01_Clean_03.jpg",
       "objectives": [
         "Các đám tinh thể urát lắng đọng ngoại bào.",
         "Các tế bào của phản ứng viêm mạn tính xung quanh đám urát: đại thực bào, limphô bào, đại thực bào ăn dị vật.",
@@ -65,7 +65,7 @@ window.LESSON_MANIFEST = {
       "durationText": "04:45",
       "sourceType": "Whisper",
       "visualCount": 10,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_02_Phinh_giap/Bai02_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_02/Bai02_Clean_03.jpg",
       "objectives": [
         "Hiện tượng tăng sản tế bào nang giáp: nang giáp nhỏ, tế bào nang giáp hình trụ thấp.",
         "Hiện tượng thoái hóa bọc: nang giáp giãn rộng, chứa đầy chất keo, tế bào nang giáp dẹt.",
@@ -85,7 +85,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:34",
       "sourceType": "Whisper",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_03_Chuyen_san_gai_co_tu_cung/Bai03_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_03/Bai03_Clean_05.jpg",
       "objectives": [
         "Biểu mô trụ đơn của vùng lộ tuyến cổ trong cổ tử cung.",
         "Biểu mô chuyển sản gai chưa trưởng thành, biểu mô chuyển sản gai trưởng thành."
@@ -103,7 +103,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:08",
       "sourceType": "Whisper",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_04_HSIL_co_tu_cung/Bai04_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_04/Bai04_Clean_04.jpg",
       "objectives": [
         "Tổn thương nghịch sản nặng: Các tế bào biểu mô sắp xếp theo hướng thẳng góc với màng đáy, tế bào có hình dạng và kích thước thay đổi khác nhau, nhân tăng sắc, méo mó, phân bào tăng, không còn giới hạn rõ lớp đáy; các biến đổi trên đã lan tới 1/3 trên của chiều dày biểu mô nhưng lớp tế bào bề mặt vẫn có nhân dẹt giống biểu mô lát tầng bình thường.",
         "Carcinôm tại chỗ: Hình ảnh nghịch sản chiếm toàn bộ chiều dày của biểu mô, lớp tế bào bề mặt có nhân tăng sắc méo mó."
@@ -121,7 +121,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:51",
       "sourceType": "Whisper",
       "visualCount": 11,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_05_Viem_ruot_thua_cap/Bai05_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_05/Bai05_Clean_04.jpg",
       "objectives": [
         "Hiện tượng sung huyết.",
         "Hiện tượng phù viêm: dịch xuất thanh huyết, dịch xuất xuất huyết, dịch xuất tơ huyết, dịch xuất mủ.",
@@ -141,7 +141,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:55",
       "sourceType": "Whisper",
       "visualCount": 5,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_06_Viem_loet_da_man_tinh/Bai06_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_06/Bai06_Clean_04.jpg",
       "objectives": [
         "Hiện tượng thấm nhập tế bào đơn nhân: lymphô bào, tương bào, đại thực bào.",
         "Hiện tượng tăng sinh mô liên kết mạch máu: nguyên bào sợi, mạch máu tân sinh."
@@ -159,7 +159,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:01",
       "sourceType": "Whisper",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_07_Viem_lao_hach/Bai07_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_07/Bai07_Clean_03.jpg",
       "objectives": [
         "Nang lao: tế bào dạng biểu mô, đại bào Langhans, chất hoại tử bã đậu, viền lymphô bào – tương bào.",
         "Mô lymphô bình thường còn lại của hạch."
@@ -177,7 +177,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:13",
       "sourceType": "Whisper",
       "visualCount": 9,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_08_Seo_loi/Bai08_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_08/Bai08_Clean_03.jpg",
       "objectives": [
         "Nguyên bào sợi.",
         "Các bó sợi collagen tăng sinh.",
@@ -196,7 +196,7 @@ window.LESSON_MANIFEST = {
       "durationText": "02:57",
       "sourceType": "Whisper",
       "visualCount": 5,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_09_Tuyen_giap_luoi/Bai09_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_09/Bai09_Clean_03.jpg",
       "objectives": [
         "Biểu mô lát tầng không sừng hóa.",
         "Nang giáp và chất keo giáp."
@@ -214,7 +214,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:18",
       "sourceType": "Whisper",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_10_U_nhu_o_luoi/Bai10_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_10/Bai10_Clean_03.jpg",
       "objectives": [
         "Cấu trúc nhú: biểu mô lát tầng tăng sinh với hiện tượng tăng gai; trục liên kết mạch máu.",
         "Các bó cơ vân trong mô đệm."
@@ -232,7 +232,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:30",
       "sourceType": "Whisper",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_11_Con_dilom_sui/Bai11_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_11/Bai11_Clean_03.jpg",
       "objectives": [
         "Biểu mô tăng sản tạo nhú có trục liên kết mạch máu.",
         "Tăng sản lớp đáy.",
@@ -252,7 +252,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:22",
       "sourceType": "Whisper",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_12_Carcinom_te_bao_gai_xam_nhap_o_luoi/Bai12_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_12/Bai12_Clean_03.jpg",
       "objectives": [
         "Carcinôm tế bào gai biệt hóa tốt: tạo cầu sừng, cầu liên bào.",
         "Tỉ lệ phân bào tăng, phân bào bất thường.",
@@ -273,7 +273,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:51",
       "sourceType": "Whisper",
       "visualCount": 5,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_13_Carcinom_te_bao_gai_dang_mun_coc_o_luoi/Bai13_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_13/Bai13_Clean_03.jpg",
       "objectives": [
         "Cấu trúc nhú.",
         "Biểu mô lát tầng tăng sản: hiện tượng tăng gai; hiện tượng tăng sừng kiểu cận sừng hóa.",
@@ -293,7 +293,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:18",
       "sourceType": "Whisper",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_14_Carcinom_te_bao_day_cua_da/Bai14_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_14/Bai14_Clean_03.jpg",
       "objectives": [
         "Đám tế bào đáy ung thư.",
         "Hiện tượng xếp hàng rào.",
@@ -314,7 +314,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:18",
       "sourceType": "Whisper",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_15_Nevi_noi_bi/Bai15_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_15/Bai15_Clean_03.jpg",
       "objectives": [
         "Các nêvi bào xếp thành đám nằm trong lớp bì.",
         "Các đám nêvi bào ứ đọng sắc tố mêlanin ở lớp bì nông.",
@@ -334,7 +334,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:30",
       "sourceType": "Whisper",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_16_Melanom_ac_cua_nuou_rang/Bai16_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_16/Bai16_Clean_03.jpg",
       "objectives": [
         "Hắc tố bào ác tính xâm nhập mô đệm niêm mạc.",
         "Hắc tố bào ác tính có nhân dị dạng, nhân quái, nhiều nhân, hạch nhân lớn, bào tương ứ đọng sắc tố mêlanin.",
@@ -354,7 +354,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:26",
       "sourceType": "Whisper",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_17_Boc_nhay_do_thoat_dich/Bai17_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_17/Bai17_Clean_03.jpg",
       "objectives": [
         "Bọc chứa chất nhầy trong mô đệm niêm mạc hốc miệng.",
         "Đại thực bào ăn chất nhầy.",
@@ -374,7 +374,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:03",
       "sourceType": "Whisper",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_18_U_tuyen_da_dang_tuyen_nuoc_bot/Bai18_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_18/Bai18_Clean_03.jpg",
       "objectives": [
         "Tế bào u tạo thành đám đặc, ống.",
         "Hiện tượng thoái hóa bọc, chuyển sản gai của các đám tế bào u.",
@@ -394,7 +394,7 @@ window.LESSON_MANIFEST = {
       "durationText": "07:38",
       "sourceType": "PDF",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_19_U_Warthin/Bai19_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_19/Bai19_Clean_03.jpg",
       "objectives": [
         "Bọc chứa dịch tiết.",
         "Biểu mô lót bọc với 2 lớp tế bào, tạo nhú thò vào lòng bọc.",
@@ -415,7 +415,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:23",
       "sourceType": "PDF",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_20_Carcinom_nhay_bi_tuyen_nuoc_bot/Bai20_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_20/Bai20_Clean_03.jpg",
       "objectives": [
         "Bọc chứa chất nhầy.",
         "Các lớp tế bào gai và tế bào tiết nhầy lót vách bọc.",
@@ -436,7 +436,7 @@ window.LESSON_MANIFEST = {
       "durationText": "04:41",
       "sourceType": "PDF",
       "visualCount": 8,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_21_Carcinom_boc_dang_tuyen_tuyen_nuoc_bot/Bai21_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_21/Bai21_Clean_03.jpg",
       "objectives": [
         "Tế bào u xếp thành cấu trúc dạng sàng, ống, đặc, bè.",
         "Hiện tượng xâm nhập quanh dây thần kinh.",
@@ -455,7 +455,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:37",
       "sourceType": "PDF",
       "visualCount": 13,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_22_U_hat_sinh_mu/Bai22_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_22/Bai22_Clean_04.jpg",
       "objectives": [
         "Bề mặt tổn thương: Hiện tượng tăng sản lớp biểu mô lát tầng không sừng hóa. Dịch xuất mủ - tơ huyết – xuất huyết ở bề mặt bị loét.",
         "Mô liên kết thưa bên dưới biểu mô: Thấm nhập tế bào viêm: limphô bào, tương bào, đại thực bào, một số bạch cầu đa nhân. Mạch máu tân sinh; tế bào nội mô phồng to."
@@ -473,7 +473,7 @@ window.LESSON_MANIFEST = {
       "durationText": "08:39",
       "sourceType": "PDF",
       "visualCount": 10,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_23_U_soi_tao_xuong_ngoai_vi/Bai23_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_23/Bai23_Clean_03.jpg",
       "objectives": [
         "Bè xương non.",
         "Đám canxi hóa nghịch dưỡng.",
@@ -492,7 +492,7 @@ window.LESSON_MANIFEST = {
       "durationText": "03:49",
       "sourceType": "PDF",
       "visualCount": 7,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_24_U_mo_nuou_rang/Bai24_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_24/Bai24_Clean_03.jpg",
       "objectives": [
         "Các tế bào u có hình dạng giống tế bào mỡ trưởng thành.",
         "Các vách sợi có nguyên bào sợi và sợi collagen.",
@@ -512,7 +512,7 @@ window.LESSON_MANIFEST = {
       "durationText": "06:06",
       "sourceType": "PDF",
       "visualCount": 10,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_25_U_lanh_mach_mau_dang_hang_o_luoi/Bai25_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_25/Bai25_Clean_03.jpg",
       "objectives": [
         "Các khoang mạch máu giãn rộng.",
         "Cục huyết khối mới hình thành.",
@@ -532,7 +532,7 @@ window.LESSON_MANIFEST = {
       "durationText": "03:31",
       "sourceType": "PDF",
       "visualCount": 4,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_26_Sarcom_soi/Bai26_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_26/Bai26_Clean_03.jpg",
       "objectives": [
         "Các tế bào u hình thoi, tạo thành bó đan chéo nhau (hình xương cá).",
         "Các hình ảnh phân bào."
@@ -550,7 +550,7 @@ window.LESSON_MANIFEST = {
       "durationText": "03:27",
       "sourceType": "PDF",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_27_Sarcom_co_van/Bai27_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_27/Bai27_Clean_03.jpg",
       "objectives": [
         "Các tế bào u hình tròn hoặc biệt hóa giống nguyên bào cơ vân, xếp thành ổ đặc, ngăn cách nhau bởi vách sợi mỏng.",
         "Hoại tử u."
@@ -568,7 +568,7 @@ window.LESSON_MANIFEST = {
       "durationText": "05:44",
       "sourceType": "PDF",
       "visualCount": 6,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_28_Sarcom_xuong/Bai28_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_28/Bai28_Clean_03.jpg",
       "objectives": [
         "Tế bào ung thư đa dạng, dị dạng.",
         "Chất dạng xương.",
@@ -589,7 +589,7 @@ window.LESSON_MANIFEST = {
       "durationText": "03:58",
       "sourceType": "PDF",
       "visualCount": 5,
-      "thumb": "Hinh_anh_Giai_phau_benh/04_Anh_vi_the/Bai_29_Sarcom_co_tron_di_can_gan/Bai29_AnhViThe_02.jpg",
+      "thumb": "Hinh_anh_Web/Bai_29/Bai29_Clean_03.jpg",
       "objectives": [
         "Các đám tế bào u cơ trơn ác tính, nhân dị dạng, có khuynh hướng tạo bó.",
         "Mô gan bình thường."
