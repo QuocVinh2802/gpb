@@ -634,7 +634,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng thoái hóa bọc.",
         "Mảnh xương chết."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "32",
@@ -653,7 +653,7 @@ window.LESSON_MANIFEST = {
         "Tăng sản nang: vùng vỏ có các nang limphô tăng sản, xếp thành nhiều lớp, kích thước không đều; trung tâm mầm giãn rộng với sự đa dạng tế bào.",
         "Tăng sản vùng cận vỏ: vùng cận vỏ giãn rộng, có nhiều limphô bào, nguyên bào T và tĩnh mạch sau mao mạch tăng sản."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "33",
@@ -670,7 +670,7 @@ window.LESSON_MANIFEST = {
       "objectives": [
         "Các xoang bạch huyết giãn rộng, chứa đầy mô bào tăng sản."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "34",
@@ -689,7 +689,7 @@ window.LESSON_MANIFEST = {
         "Thấm nhập lan tỏa các tế bào limphô kích thước lớn (giống với limphô bào B ngoài nang: tế bào lớn gấp 3–5 lần limphô bào nhỏ, nhân lớn hình tròn hay bầu dục, có 1–2 hạch nhân to).",
         "Tỷ lệ phân bào cao, phân bào bất thường."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "35",
@@ -708,7 +708,7 @@ window.LESSON_MANIFEST = {
         "Đa dạng tế bào: Tế bào Reed-Sternberg kinh điển: Dạng hai nhân (tế bào Reed-Sternberg kinh điển điển hình), Dạng nhiều nhân. Tế bào Reed-Sternberg biến thể dạng một nhân (tế bào Hodgkin). Limphô bào, tương bào, bạch cầu đa nhân ái toan.",
         "Hiện tượng xơ hóa."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "36",
@@ -727,7 +727,7 @@ window.LESSON_MANIFEST = {
         "Cầu sừng.",
         "Nhu mô hạch còn sót lại."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "37",
@@ -746,7 +746,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng hoại tử trung tâm.",
         "Nhu mô phổi quanh u bị viêm, xuất huyết, xơ hóa."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "38",
@@ -765,7 +765,7 @@ window.LESSON_MANIFEST = {
         "Tế bào ung thư lót vách phế nang, tạo nhú.",
         "Một số đám tế bào ung thư rớt vào lòng phế nang."
       ],
-      "ready": false
+      "ready": true
     }
   ]
 };
