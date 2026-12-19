@@ -52,7 +52,7 @@ window.LESSON_MANIFEST = {
         "Các tế bào của phản ứng viêm mạn tính xung quanh đám urát: đại thực bào, limphô bào, đại thực bào ăn dị vật.",
         "Phản ứng hóa sợi: nguyên bào sợi, sợi collagen."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "02",
@@ -72,7 +72,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng xuất huyết, lắng đọng tinh thể cholesterol, đại thực bào ứ đọng hemosiderin.",
         "Mô đệm thấm nhập limphô bào, tăng sinh mô sợi."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "03",
@@ -90,7 +90,7 @@ window.LESSON_MANIFEST = {
         "Biểu mô trụ đơn của vùng lộ tuyến cổ trong cổ tử cung.",
         "Biểu mô chuyển sản gai chưa trưởng thành, biểu mô chuyển sản gai trưởng thành."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "04",
@@ -108,7 +108,7 @@ window.LESSON_MANIFEST = {
         "Tổn thương nghịch sản nặng: Các tế bào biểu mô sắp xếp theo hướng thẳng góc với màng đáy, tế bào có hình dạng và kích thước thay đổi khác nhau, nhân tăng sắc, méo mó, phân bào tăng, không còn giới hạn rõ lớp đáy; các biến đổi trên đã lan tới 1/3 trên của chiều dày biểu mô nhưng lớp tế bào bề mặt vẫn có nhân dẹt giống biểu mô lát tầng bình thường.",
         "Carcinôm tại chỗ: Hình ảnh nghịch sản chiếm toàn bộ chiều dày của biểu mô, lớp tế bào bề mặt có nhân tăng sắc méo mó."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "05",
@@ -128,7 +128,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng thấm nhập bạch cầu đa nhân trung tính.",
         "Hiện tượng hoại tử niêm mạc."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "06",
@@ -146,7 +146,7 @@ window.LESSON_MANIFEST = {
         "Hiện tượng thấm nhập tế bào đơn nhân: lymphô bào, tương bào, đại thực bào.",
         "Hiện tượng tăng sinh mô liên kết mạch máu: nguyên bào sợi, mạch máu tân sinh."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "07",
@@ -164,7 +164,7 @@ window.LESSON_MANIFEST = {
         "Nang lao: tế bào dạng biểu mô, đại bào Langhans, chất hoại tử bã đậu, viền lymphô bào – tương bào.",
         "Mô lymphô bình thường còn lại của hạch."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "08",
@@ -183,7 +183,7 @@ window.LESSON_MANIFEST = {
         "Các bó sợi collagen tăng sinh.",
         "Các bó sợi hyalin hóa."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "09",
@@ -201,7 +201,7 @@ window.LESSON_MANIFEST = {
         "Biểu mô lát tầng không sừng hóa.",
         "Nang giáp và chất keo giáp."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "10",
@@ -219,7 +219,7 @@ window.LESSON_MANIFEST = {
         "Cấu trúc nhú: biểu mô lát tầng tăng sinh với hiện tượng tăng gai; trục liên kết mạch máu.",
         "Các bó cơ vân trong mô đệm."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "11",
@@ -239,7 +239,7 @@ window.LESSON_MANIFEST = {
         "Tế bào rỗng trong các lớp trung gian và lớp bề mặt.",
         "Mô đệm thấm nhập tế bào viêm."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "12",
@@ -260,7 +260,7 @@ window.LESSON_MANIFEST = {
         "Phản ứng mô đệm; thấm nhập limphô bào, tương bào.",
         "Tuyến nước bọt phụ: túi tuyến tiết dịch nhầy, ống bài xuất."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "13",
@@ -280,7 +280,7 @@ window.LESSON_MANIFEST = {
         "Mào biểu mô phình to.",
         "Trục liên kết mạch máu."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "14",
@@ -301,7 +301,7 @@ window.LESSON_MANIFEST = {
         "Sắc tố mêlanin.",
         "Các phần phụ bình thường của da: nang lông, tuyến bã, tuyến mồ hôi."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "15",
@@ -321,7 +321,7 @@ window.LESSON_MANIFEST = {
         "Các đám nêvi bào biệt hóa thành cấu trúc giống thể Meissner.",
         "Phần phụ da bình thường: nang lông, tuyến bã, tuyến mồ hôi."
       ],
-      "ready": false
+      "ready": true
     },
     {
       "id": "16",
