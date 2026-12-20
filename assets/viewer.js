@@ -54,6 +54,11 @@
       else btnNext.classList.add('disabled');
     }
 
+    const btnQuizLesson = document.getElementById('btnQuizLesson');
+    if (btnQuizLesson) {
+      btnQuizLesson.href = `quiz.html?lesson=${meta.id}`;
+    }
+
     const btnDone = document.getElementById('btnDone');
     if (btnDone) {
       const syncDone = () => {
@@ -527,7 +532,7 @@
 
   if (meta.ready) {
     const script = document.createElement('script');
-    script.src = `data/lessons/bai_${meta.id}.js?v=5`;
+    script.src = `data/lessons/bai_${meta.id}.js?v=6`;
     script.onload = () => {
       if (window.LESSON_DATA) renderReadyLesson(window.LESSON_DATA);
       else renderPendingLesson();

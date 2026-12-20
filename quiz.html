@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ôn nhanh trước thi — Giải phẫu bệnh thực tập (38 bài)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Mali:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css?v=6">
+</head>
+<body class="quiz-page">
+
+<header class="toolbar quiz-toolbar">
+  <div class="toolbar-left">
+    <a class="nav-pill" href="index.html">← Mục lục</a>
+    <span class="brand-pill">Ôn nhanh trước thi</span>
+  </div>
+
+  <div class="quiz-tabs" role="tablist" aria-label="Chế độ ôn tập">
+    <button class="quiz-tab active" data-mode="diag" role="tab" aria-selected="true">1. Đoán tên bệnh</button>
+    <button class="quiz-tab" data-mode="mt" role="tab" aria-selected="false">2. Đoán khoanh mục tiêu</button>
+  </div>
+
+  <div class="toolbar-right">
+    <span class="quiz-progress-pill" id="progressPill">Đang tải...</span>
+    <button class="action-btn" id="btnResetProgress" title="Xóa tiến độ Đã chắc / Cần ôn lại trong phạm vi hiện tại">Đặt lại</button>
+  </div>
+</header>
+
+<main class="quiz-shell">
+  <section class="quiz-filters" aria-label="Bộ lọc phạm vi ôn tập">
+    <label class="quiz-select-wrap">
+      <span class="quiz-filter-label">Phạm vi</span>
+      <select id="scopeSelect" class="quiz-select"></select>
+    </label>
+
+    <label class="quiz-toggle" id="optClinicalWrap">
+      <input type="checkbox" id="optClinical">
+      <span>Gồm đại thể/lâm sàng</span>
+    </label>
+
+    <label class="quiz-toggle" id="optShowLessonWrap" style="display:none">
+      <input type="checkbox" id="optShowLesson" checked>
+      <span>Hiện tên bài gợi ý</span>
+    </label>
+  </section>
+
+  <section class="quiz-card" id="quizCard">
+    <div class="quiz-card-top">
+      <div class="quiz-meta-left">
+        <span class="quiz-qcount" id="qCount">Câu 1</span>
+        <span class="quiz-state-badge" id="qStateBadge" style="display:none"></span>
+        <span class="quiz-lesson-badge" id="qLessonBadge" style="display:none"></span>
+      </div>
+      <div class="quiz-meta-right">
+        <button class="quiz-mini-btn" id="btnToggleOverlay" style="display:none">Hiện khoanh MT</button>
+        <button class="quiz-mini-btn" id="btnZoom" title="Phóng to ảnh">🔍 Phóng to</button>
+      </div>
+    </div>
+
+    <p class="quiz-prompt" id="qPrompt">Nhìn hình dưới đây và nhập chẩn đoán tên bệnh / tiêu bản:</p>
+
+    <div class="quiz-stage-outer">
+      <div class="quiz-stage-wrap" id="quizStageWrap"></div>
+    </div>
+
+    <div class="quiz-legend" id="quizLegend" style="display:none"></div>
+
+    <div class="quiz-hints" id="quizHints">
+      <div class="quiz-hint-btns" id="hintBtns"></div>
+      <div class="quiz-hint-body" id="hintBody" style="display:none"></div>
+    </div>
+
+    <form class="quiz-input-row" id="answerForm" autocomplete="off">
+      <input
+        id="answerInput"
+        class="quiz-input"
+        type="text"
+        placeholder="Nhập chẩn đoán ngắn... (vd: bcc, phình giáp, bọc chân răng)"
+        autocomplete="off"
+        autocapitalize="off"
+        spellcheck="false"
+      >
+      <button type="submit" class="quiz-btn quiz-btn-primary" id="btnCheck">Kiểm tra</button>
+      <button type="button" class="quiz-btn quiz-btn-ghost" id="btnPeek">Xem nhanh</button>
+    </form>
+
+    <div class="quiz-feedback" id="quizFeedback" style="display:none">
+      <div class="quiz-fb-head">
+        <span class="quiz-result-badge" id="fbBadge"></span>
+        <button type="button" class="quiz-override-btn" id="btnOverride" style="display:none">Tính là đúng</button>
+      </div>
+      <div class="quiz-fb-reason" id="fbReason"></div>
+      <div class="quiz-fb-confuser" id="fbConfuser" style="display:none"></div>
+      <div class="quiz-fb-answer" id="fbAnswer"></div>
+      <div class="quiz-fb-explain" id="fbExplain"></div>
+      <div class="quiz-fb-links">
+        <button type="button" class="quiz-mini-btn quiz-mini-accent" id="btnFbOverlay" style="display:none">Hiện khoanh mục tiêu</button>
+        <a class="quiz-mini-btn" id="linkOpenLesson" href="#" target="_blank" rel="noopener">Mở bài gốc →</a>
+      </div>
+      <div class="quiz-actions">
+        <button type="button" class="quiz-act-btn quiz-act-review" id="btnMarkReview">Cần ôn lại ↻</button>
+        <button type="button" class="quiz-act-btn quiz-act-mastered" id="btnMarkMastered">Đã chắc ✓</button>
+        <button type="button" class="quiz-act-btn quiz-act-next" id="btnNext">Câu tiếp →</button>
+      </div>
+    </div>
+
+    <div class="quiz-hotkey-note">Mẹo: Nhấn <strong>Enter</strong> để kiểm tra, nhấn <strong>Enter</strong> lần nữa để sang câu tiếp.</div>
+  </section>
+
+  <section class="quiz-done-card" id="quizDoneCard" style="display:none">
+    <div class="quiz-done-icon">🎉</div>
+    <h2 id="doneTitle">Bạn đã chắc hết câu trong phạm vi này!</h2>
+    <p id="doneDesc"></p>
+    <div class="quiz-done-actions">
+      <button type="button" class="quiz-btn quiz-btn-primary" id="btnRestartScope">Làm lại từ đầu (phạm vi này)</button>
+      <button type="button" class="quiz-btn quiz-btn-ghost" id="btnSwitchAll">Chuyển sang Tất cả 38 bài</button>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="quizLightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-inner quiz-lb-inner">
+    <div class="lightbox-head">
+      <strong id="quizLbTitle" style="font-size:14px;color:#0f172a;">Phóng to tiêu bản</strong>
+      <button class="lightbox-close" id="quizLbClose">Đóng (Esc)</button>
+    </div>
+    <div id="quizLbBody"></div>
+  </div>
+</div>
+
+<script src="data/quiz_bank.js?v=6"></script>
+<script src="data/quiz_aliases.js?v=6"></script>
+<script src="assets/quiz.js?v=6"></script>
+</body>
+</html>
